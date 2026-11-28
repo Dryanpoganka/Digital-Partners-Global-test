@@ -917,7 +917,7 @@
 
   <section id="catalog" class="catalog wrap">
     <div class="row">
-      <div class="col-4">
+      <div class="col-12 col-lg-4">
         <h2 class="section-title">Choose a home</h2>
         <div class="catalog-side">
           <div class="filter" style="margin-top: 44px">
@@ -970,7 +970,7 @@
           <a class="catalog-clear link-line" href="#catalog" on:click|preventDefault={clearFilters}>Clear filters</a>
         </div>
       </div>
-      <div class="col-8">
+      <div class="col-12 col-lg-8">
         <FlatList {groups} total={flats.length} {favorites} {config} onOpen={openFlat} onFavorite={toggleFavorite} />
       </div>
     </div>
@@ -1893,7 +1893,7 @@
   .location {
     position: relative;
     height: 100vh;
-    min-width: 1200px;
+    ;
     overflow: hidden;
     background: var(--surface);
   }
@@ -2017,7 +2017,6 @@
   }
 
   .mortgage {
-    min-width: 1200px;
     padding-top: 184px;
     padding-bottom: 184px;
   }
@@ -2212,7 +2211,6 @@
 
   .progress-section {
     position: relative;
-    min-width: 1200px;
   }
 
   .progress-panel {
@@ -2332,7 +2330,6 @@
   }
 
   .news {
-    min-width: 1200px;
     padding-top: 184px;
     padding-bottom: 184px;
   }
@@ -2418,7 +2415,6 @@
   }
 
   .questions {
-    min-width: 1200px;
     padding: 0 var(--margin);
     background: var(--field-1);
   }
@@ -2542,7 +2538,7 @@
   .visit {
     position: relative;
     height: 100vh;
-    min-width: 1200px;
+    ;
     overflow: hidden;
     background: var(--ink);
   }
@@ -2671,7 +2667,7 @@
     grid-template-columns: 1fr 1fr;
     height: 100vh;
     min-height: 760px;
-    min-width: 1200px;
+    ;
     background: var(--bg);
   }
 
