@@ -1,6 +1,24 @@
 
 
-<script></script>
+<script lang="ts">
+  import Card from "./card.svelte";
+  import type { ICardData } from "./types";
+  interface IData {
+    card:ICardData[]
+  }
+ 
+
+  const getData = async ():Promise<ICardData[]> => {
+    const res = await fetch('/api/specialOffers.json');
+
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data:IData = await res.json();
+    return data.card;
+  }
+  
+
+
+</script>
 
 
 
@@ -10,10 +28,22 @@
       <h2 class="header-special-offers">Special offers</h2>
       <p class="description-special-offers">Four homes at 7% off the list price until 31 December.</p>
     </div>
-
+    {#await getData()}
+      <p>Загрузка</p>
+    {:then card} 
     <div class="cards-special-offers">
+      {#each card as item }
+        <Card {...item}/>
+      {/each}
       
+   
     </div>
+    {:catch error}
+    <p>Ошибка :{error.message}</p>
+
+    {/await}
+      
+  
 
   </section>
 
@@ -50,6 +80,7 @@
     .cards-special-offers {
       display: flex;
       justify-content: space-between;
+      gap: 24px;
     }
 
     

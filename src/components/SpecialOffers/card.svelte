@@ -1,9 +1,106 @@
 
 
 
-<script></script>
+<script lang="ts">
+    import type {ICardData} from './types';
+    interface Props extends ICardData { 
+
+}
+
+    const {img,imgAlt,floor,info,link,name,size,price, priceSale,rooms}:Props = $props();
+
+</script>
+
+
+<div class="special-offers-card-wrapper">
+
+    <img class="special-offers-card-image" src={img.desktop} srcset="{img.mobile} 375w, {img.tablet} 768w" alt={imgAlt} />
+
+    <div class="special-offers-card-info">
+        <div>
+            <span class="special-offers-card-small-text">{`${name}, floor ${floor}`}</span>
+        </div>
+        <div  >
+            <span class="special-offers-card-lead-text">{`${rooms} bedrooms, ${size} m2`}</span>
+        </div>
+        <div >
+            <span class="special-offers-card-small-text">
+                {info}
+            </span>
+            </div>
+
+        <div class="special-offers-price-wrapper">
+            <span class="special-offers-card-lead-text">{`${price}`}</span>
+            <span class="special-offers-card-small-text">{`${priceSale}`}</span>
+        </div>
+        <div class="special-offert-card-link-wrapper">
+        <a class="special-offers-card-link" href={link}>Book a viewing</a>
+        </div>
+    </div>
+</div>
 
 
 
+<style>
 
-<style></style>
+    .special-offers-card-wrapper {
+        max-height: 603px;
+    }
+
+    .special-offers-card-image {
+        aspect-ratio: 326/408;
+    }
+
+    .special-offers-card-info {
+        padding: 20px 0 0 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .special-offers-card-small-text {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 145%;
+        color: var(--muted);
+    }
+
+    .special-offers-card-lead-text{
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 135%;
+        color: var(--ink);
+
+    }
+
+    .special-offers-price-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .special-offert-card-link-wrapper {
+        height: 36px;
+        display: flex;
+        align-items: end;
+    }
+
+    .special-offers-card-link {
+        position: relative;
+        font-size: 17px;
+        line-height: 120%;
+        font-weight: 500;
+        color: var(--ink);
+        &::after {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 91%;
+            height: 1px;
+            background: var(--ink);
+            bottom: 4px;
+            left: 0;
+        }
+    }
+
+</style>

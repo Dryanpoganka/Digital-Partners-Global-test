@@ -1,0 +1,68 @@
+{
+  "card": [
+    {
+      "img": {
+        "desktop": "/special-offers/assets/offer-QS-1209.png",
+        "tablet": "/special-offers/assets/offer-QS-1209.png",
+        "mobile": "/special-offers/assets/offer-QS-1209.png"
+      },
+      "imgAlt": "Quayside",
+      "name": "Quayside",
+      "floor": "12",
+      "rooms": "2",
+      "size": "58.1 m²",
+      "info": "Water side, no balcony",
+      "price": "£361,800",
+      "priceSale": "£389,000",
+      "link": "/"
+    },
+    {
+      "img": {
+        "desktop": "/special-offers/assets/offer-QS-1209.png",
+        "tablet": "/special-offers/assets/offer-QS-1209.png",
+        "mobile": "/special-offers/assets/offer-QS-1209.png"
+      },
+      "imgAlt": "Crane House",
+      "name": "Crane House",
+      "floor": "9",
+      "rooms": "2",
+      "size": "58.4 m²",
+      "info": "North-west corner, balcony over the courtyard",
+      "price": "£311,100",
+      "priceSale": "£334,500",
+      "link": "/"
+    },
+    {
+      "img": {
+        "desktop": "/special-offers/assets/offer-QS-1209.png",
+        "tablet": "/special-offers/assets/offer-QS-1209.png",
+        "mobile": "/special-offers/assets/offer-QS-1209.png"
+      },
+      "imgAlt": "Yard",
+      "name": "Yard",
+      "floor": "7",
+      "rooms": "2",
+      "size": "70.3 m²",
+      "info": "South-east corner, balcony over the courtyard",
+      "price": "£339,900",
+      "priceSale": "£365,500",
+      "link": "/"
+    },
+    {
+      "img": {
+        "desktop": "/special-offers/assets/offer-QS-1209.png",
+        "tablet": "/special-offers/assets/offer-QS-1209.png",
+        "mobile": "/special-offers/assets/offer-QS-1209.png"
+      },
+      "imgAlt": "Terrace",
+      "name": "Terrace",
+      "floor": "6",
+      "rooms": "2",
+      "size": "2",
+      "info": "Old town side, balcony facing the old town",
+      "price": "£382,200",
+      "priceSale": "£411,000",
+      "link": "/"
+    }
+  ]
+}
