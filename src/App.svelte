@@ -21,6 +21,9 @@
   import ModalLead from './components/ModalLead.svelte';
   import ModalCallback from './components/ModalCallback.svelte';
 
+  import SpecialOffers from './components/SpecialOffers/SpecialOffers.svelte';
+
+
   import quayAerial from './assets/about/quay-aerial.png';
   import interior1 from './assets/about/interior-1.png';
   import interior2 from './assets/about/interior-2.png';
@@ -31,6 +34,9 @@
   import iconHeight from './assets/icons/height.png';
   import iconWave from './assets/icons/wave.png';
   import iconBoard from './assets/icons/board.png';
+
+
+
 
   gsap.registerPlugin(ScrollTrigger, SplitText);
   maplibregl.setWorkerUrl(mapWorker);
@@ -905,6 +911,9 @@
       </div>
     </div>
   </section>
+
+ <SpecialOffers/>
+
 
   <section id="catalog" class="catalog wrap">
     <div class="row">
