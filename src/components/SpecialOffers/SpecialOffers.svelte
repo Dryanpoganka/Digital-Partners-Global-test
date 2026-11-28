@@ -67,8 +67,9 @@
       @media (max-width:540px) {
         font-size: 12px;
       }
-      @media (max-width:500) {
+      @media (max-width:500px) {
         font-size: 18px;
+        padding:5.3333em 0.8889em;
       }
     }
 
@@ -81,6 +82,7 @@
           gap: 0.8889em;
           margin-bottom: 2.6667em;
         }
+
     }
 
     .header-special-offers {
@@ -88,6 +90,10 @@
       line-height: 95%;
       color: var(--field-1-in);
       font-weight: 400;
+
+      @media (max-width:500px) {
+        font-size: 1.8889em;
+      }
     }
 
     .description-special-offers {
@@ -98,6 +104,10 @@
       max-width: 420px;
       padding-right:1.8333em;
 
+      @media (max-width:500px) {
+        font-size: 1.1111em;
+        padding-right: 0;
+      }
      
     }
 
@@ -108,8 +118,22 @@
        @media (max-width: 860px) {
       flex-wrap: wrap;
         gap:  2.6667em 1.3333em ;
-
     }
+
+
+  @media (max-width: 500px) {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: -1.7778em;
+    padding-inline: 1.7778em;
+    scroll-padding-inline: 1.7778em;
+
+    &::-webkit-scrollbar { display: none; }
+  }
+
     > :global(*) {
       flex: 1 1 0;
       min-width: 0;
@@ -117,6 +141,12 @@
       @media (max-width: 860px) {
         flex: 0 0 calc((100% - 1.3333em) / 2);
       }
+
+         @media (max-width: 500px) {
+    flex: 0 0 15.5556em; /* 280px при 18px */
+    max-width: none;
+    scroll-snap-align: start;
+    }
     }
 
   

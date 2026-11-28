@@ -21,7 +21,7 @@
             <span class="special-offers-card-small-text">{`${name}, floor ${floor}`}</span>
         </div>
         <div  >
-            <span class="special-offers-card-lead-text">{`${rooms} bedrooms, ${size} m2`}</span>
+            <span class="special-offers-card-lead-text">{`${rooms} bedrooms, ${size}`}</span>
         </div>
         <div >
             <span class="special-offers-card-small-text">
@@ -46,8 +46,13 @@
     .special-offers-card-wrapper {
         /* max-height: 603px; */
         @media (max-width:860px) {
-            max-width: calc(50% );
+            max-width: 50%;
         }
+         @media (max-width: 500px) {
+    flex: 0 0 calc((100% - 1.3333em) * 0.75);
+    max-width: none;
+    scroll-snap-align: start;
+  }
     }
 
     .special-offers-card-image {
@@ -55,6 +60,10 @@
 
         @media (max-width:860px) {
             aspect-ratio: 340/408;
+        }
+
+        @media (max-width:500px) {
+            aspect-ratio: 280/408;
         }
     }
 
