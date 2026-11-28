@@ -52,35 +52,40 @@
   <style>
 
     .section-special-offers {
-        padding: 160px 32px;
+      font-size: 18px;  
+      padding: 8.8889em 1.7778em;
+
+      @media (max-width:1280px) {
+        font-size: 14px;
+      }
     }
 
     .wrapper-special-offers {
         display: flex;
         justify-content: space-between;
-        margin-bottom: 64px;
+        margin-bottom: 3.5556em;
     }
 
     .header-special-offers {
-      font-size: 64px;
+      font-size: 3.3556em;
       line-height: 95%;
       color: var(--field-1-in);
       font-weight: 400;
     }
 
     .description-special-offers {
-      font-size: 24px;
+      font-size: 1.33em;
       line-height: 135%;
       color: var(--field-1-in);
       font-weight: 400;
       max-width: 420px;
-      padding-right:33px ;
+      padding-right:1.8333em;
     }
 
     .cards-special-offers {
       display: flex;
       justify-content: space-between;
-      gap: 24px;
+      gap: 1.333em;
     }
 
     

@@ -52,21 +52,21 @@
     }
 
     .special-offers-card-info {
-        padding: 20px 0 0 0;
+        padding: 1.111em 0 0 0;
         display: flex;
         flex-direction: column;
-        gap: 6px;
+        gap: 0.333em;
     }
 
     .special-offers-card-small-text {
-        font-size: 14px;
+        font-size: 0.7778em;
         font-weight: 400;
         line-height: 145%;
         color: var(--muted);
     }
 
     .special-offers-card-lead-text{
-        font-size: 24px;
+        font-size: 1.333em;
         font-weight: 400;
         line-height: 135%;
         color: var(--ink);
@@ -75,19 +75,19 @@
 
     .special-offers-price-wrapper {
         display: flex;
-        align-items: center;
-        gap: 12px;
+        align-items: baseline;
+        gap: 0.6667em;
     }
 
     .special-offert-card-link-wrapper {
-        height: 36px;
+        height: 2em;
         display: flex;
         align-items: end;
     }
 
     .special-offers-card-link {
         position: relative;
-        font-size: 17px;
+        font-size: 0.9444em;
         line-height: 120%;
         font-weight: 500;
         color: var(--ink);
@@ -98,7 +98,7 @@
             width: 91%;
             height: 1px;
             background: var(--ink);
-            bottom: 4px;
+            bottom: 0.2222em;
             left: 0;
         }
     }
