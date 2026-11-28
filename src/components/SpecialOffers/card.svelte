@@ -44,11 +44,18 @@
 <style>
 
     .special-offers-card-wrapper {
-        max-height: 603px;
+        /* max-height: 603px; */
+        @media (max-width:860px) {
+            max-width: calc(50% );
+        }
     }
 
     .special-offers-card-image {
         aspect-ratio: 326/408;
+
+        @media (max-width:860px) {
+            aspect-ratio: 340/408;
+        }
     }
 
     .special-offers-card-info {

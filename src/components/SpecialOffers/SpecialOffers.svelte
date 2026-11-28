@@ -58,12 +58,29 @@
       @media (max-width:1280px) {
         font-size: 14px;
       }
+        @media (max-width:860px) {
+        font-size: 18px;
+      }
+      @media (max-width:660px) {
+        font-size: 14px;
+      }
+      @media (max-width:540px) {
+        font-size: 12px;
+      }
+      @media (max-width:500) {
+        font-size: 18px;
+      }
     }
 
     .wrapper-special-offers {
         display: flex;
         justify-content: space-between;
         margin-bottom: 3.5556em;
+        @media (max-width:768px) {
+          flex-direction: column;
+          gap: 0.8889em;
+          margin-bottom: 2.6667em;
+        }
     }
 
     .header-special-offers {
@@ -80,12 +97,31 @@
       font-weight: 400;
       max-width: 420px;
       padding-right:1.8333em;
+
+     
     }
 
     .cards-special-offers {
       display: flex;
       justify-content: space-between;
       gap: 1.333em;
+       @media (max-width: 860px) {
+      flex-wrap: wrap;
+        gap:  2.6667em 1.3333em ;
+
+    }
+    > :global(*) {
+      flex: 1 1 0;
+      min-width: 0;
+
+      @media (max-width: 860px) {
+        flex: 0 0 calc((100% - 1.3333em) / 2);
+      }
+    }
+
+  
+
+  
     }
 
     
